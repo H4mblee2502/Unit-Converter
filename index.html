@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert Kilogram and Pounds</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="convertBox">
+            <h1 class="heading">CONVERSION</h1>
+            <h3 class="subheading">Quickly convert between kg and lbs</h3>
+
+            <input type="number" id="display" class="displayValue" placeholder="0">
+
+            <p id="result" class="resultText"></p>
+
+            <h3></h3>
+            <select id="selectOption" class="option">
+                <option value="kg" id="convertToKilogram">
+                    Kilogram</option>
+                <option value="lbs" id="convertToPounds">
+                    Pounds</option>
+            </select>
+
+
+            <div class="formula">
+                <span>Formula</span> <h4 class="subtext" id="subText">for an approximate result, divide the mass value by</h4>
+            </div>
+            <button class="submitBtn" id="submit">Submit</button>
+    </div>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
